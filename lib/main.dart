@@ -57,7 +57,9 @@ class MainApp extends StatelessWidget {
                     Icon(Icons.home, color: Colors.blue, size: 40),
                     Icon(Icons.star, color: Colors.amber, size: 40),
                     Icon(Icons.sailing, color: Colors.grey, size: 40),
-               ],
+                    Icon(Icons.phone, color: Colors.red, size: 40),
+                  ],
+
              ),
             ],
            ),   
