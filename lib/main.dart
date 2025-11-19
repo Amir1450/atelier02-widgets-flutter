@@ -13,21 +13,22 @@ class MainApp extends StatelessWidget {
       title: 'Atelier Flutter 02',
       home: Scaffold(
         appBar: AppBar(
+          backgroundColor: Colors.deepPurple,
           title:  Text('Atelier Flutter 02 - Widgets de base'),
         ),
         body: SingleChildScrollView(
            child: Column(
-            mainAxisSize: MainAxisSize.min,
+            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
             children: [
               Text('Hello World!'),
               Text('JE SUIS SALIM AMIR!'),
             Container(
-              margin: EdgeInsets.all(20), 
+              margin: EdgeInsets.all(28), 
               padding: EdgeInsets.all(16),
               decoration: BoxDecoration(
-               color: Colors.greenAccent, 
+               color: Colors.pinkAccent, 
                borderRadius: BorderRadius.all(
-                 Radius.circular(24),  
+                 Radius.circular(35),  
                ),
               ),
               child: Text(
@@ -39,7 +40,7 @@ class MainApp extends StatelessWidget {
              Text('Texte ajouté sous le Container'),
 
             Stack(
-                  alignment: Alignment.topRight,
+                  alignment: AlignmentDirectional.bottomStart,
                   children: [
                   Container(width: 200, height: 200, color: Colors.blue[100]),
                   Icon(Icons.star, size: 100, color: Colors.amber),
@@ -51,7 +52,7 @@ class MainApp extends StatelessWidget {
                   ],
                  ),
                 Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceAround,
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     Icon(Icons.home, color: Colors.blue, size: 40),
@@ -66,10 +67,10 @@ class MainApp extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
-              Text('Titre principal', style: TextStyle(fontSize: 22)),
+              Text('Titre principal', style: TextStyle(fontSize: 44)),
               SizedBox(height: 20),
               Text('Sous-titre ou description'),
-              Icon(Icons.thumb_up, color: Colors.green, size: 40),
+              Icon(Icons.thumb_up, color: Colors.green, size: 19),
               ],
              ),
             ],
