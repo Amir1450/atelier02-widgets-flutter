@@ -15,7 +15,7 @@ class MainApp extends StatelessWidget {
         appBar: AppBar(
           title:  Text('Atelier Flutter 02 - Widgets de base'),
         ),
-        body: Center(
+        body: SingleChildScrollView(
            child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -60,6 +60,17 @@ class MainApp extends StatelessWidget {
                     Icon(Icons.phone, color: Colors.red, size: 40),
                   ],
 
+
+             ),
+             Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+              Text('Titre principal', style: TextStyle(fontSize: 22)),
+              SizedBox(height: 20),
+              Text('Sous-titre ou description'),
+              Icon(Icons.thumb_up, color: Colors.green, size: 40),
+              ],
              ),
             ],
            ),   
