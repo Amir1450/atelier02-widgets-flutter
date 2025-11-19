@@ -21,11 +21,30 @@ class MainApp extends StatelessWidget {
             children: [
               Text('Hello World!'),
               Text('JE SUIS SALIM AMIR!'),
-            ]
-          
-          )
+            Container(
+              margin: EdgeInsets.all(20), 
+              padding: EdgeInsets.all(16),
+              decoration: BoxDecoration(
+               color: Colors.greenAccent, 
+               borderRadius: BorderRadius.all(
+                 Radius.circular(24),  
+               ),
+              ),
+              child: Text(
+               'Boîte stylisée avec Container',
+               style: TextStyle(color: Colors.yellow, fontSize: 18),
+              ),
+            ),
+           
+             Text('Texte ajouté sous le Container'),
+
+            
+              ],
+             ),
+            
+          ),
         ),
-      ),
-    );
+      );
+    
   }
 }
